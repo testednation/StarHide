@@ -557,10 +557,10 @@ void create_ui(HWND hwnd) {
     set_font(g.hTab, g.font);
 
     const wchar_t* tabs[] = {
-        L"1. OS Version & Edition",
-        L"2. Device & Manufacturer Spoofing (All Manufacturers)",
-        L"3. Per-App Rules & IFEO",
-        L"4. System Switches & Live Probe"
+        L"1. OS Version && Edition",
+        L"2. Device && Manufacturer Spoofing (All Manufacturers)",
+        L"3. Per-App Rules && IFEO",
+        L"4. System Switches && Live Probe"
     };
     for (int i = 0; i < 4; ++i) {
         TCITEMW ti{};
@@ -622,7 +622,7 @@ void create_ui(HWND hwnd) {
 
     g.hDevList = CreateWindowExW(WS_EX_CLIENTEDGE, WC_LISTVIEWW, L"",
                                  WS_CHILD | LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS,
-                                 S(26), S(114), S(926), S(290), hwnd, (HMENU)IDC_DEV_LIST, nullptr, nullptr);
+                                 S(26), S(114), S(926), S(276), hwnd, (HMENU)IDC_DEV_LIST, nullptr, nullptr);
     ListView_SetExtendedListViewStyle(g.hDevList, LVS_EX_FULLROWSELECT | LVS_EX_GRIDLINES | LVS_EX_DOUBLEBUFFER);
     set_font(g.hDevList, g.font);
     add_column(g.hDevList, 0, L"Manufacturer", 150);
@@ -633,28 +633,29 @@ void create_ui(HWND hwnd) {
     add_column(g.hDevList, 5, L"Device ID", 170);
     g.tab1.push_back(g.hDevList);
 
-    // Feature checkboxes row
-    g.hChkSmbios = mk_chk(hwnd, IDC_CHK_SMBIOS, L"SMBIOS (RSMB)", 26, 412, 120, 22, g.tab1);
-    g.hChkAcpi   = mk_chk(hwnd, IDC_CHK_ACPI,   L"ACPI OEMID",   150, 412, 105, 22, g.tab1);
-    g.hChkReg    = mk_chk(hwnd, IDC_CHK_REG,    L"BIOS/OEM Reg", 260, 412, 112, 22, g.tab1);
-    g.hChkWmi    = mk_chk(hwnd, IDC_CHK_WMI,    L"WMI",          376, 412, 55,  22, g.tab1);
-    g.hChkMac    = mk_chk(hwnd, IDC_CHK_MAC,    L"MAC OUI",      436, 412, 82,  22, g.tab1);
-    g.hChkMachId = mk_chk(hwnd, IDC_CHK_MACHID, L"Machine IDs",  522, 412, 100, 22, g.tab1);
-    g.hChkGpu    = mk_chk(hwnd, IDC_CHK_GPU,    L"GPU/Display",  628, 412, 100, 22, g.tab1);
-    g.hChkHost   = mk_chk(hwnd, IDC_CHK_HOST,   L"Hostname",     732, 412, 88,  22, g.tab1);
-    g.hChkRand   = mk_chk(hwnd, IDC_CHK_RAND,   L"Rand Serials", 826, 412, 120, 22, g.tab1);
+    // Feature checkboxes (2 clean unclipped rows)
+    g.hChkSmbios = mk_chk(hwnd, IDC_CHK_SMBIOS, L"SMBIOS (RSMB)",     26, 396, 150, 22, g.tab1);
+    g.hChkAcpi   = mk_chk(hwnd, IDC_CHK_ACPI,   L"ACPI OEMID",       184, 396, 130, 22, g.tab1);
+    g.hChkReg    = mk_chk(hwnd, IDC_CHK_REG,    L"BIOS/OEM Registry",322, 396, 165, 22, g.tab1);
+    g.hChkWmi    = mk_chk(hwnd, IDC_CHK_WMI,    L"WMI Providers",    496, 396, 140, 22, g.tab1);
+    g.hChkMac    = mk_chk(hwnd, IDC_CHK_MAC,    L"MAC OUI",          646, 396, 120, 22, g.tab1);
+
+    g.hChkMachId = mk_chk(hwnd, IDC_CHK_MACHID, L"Machine IDs / GUID",26, 420, 150, 22, g.tab1);
+    g.hChkGpu    = mk_chk(hwnd, IDC_CHK_GPU,    L"GPU / Display",    184, 420, 130, 22, g.tab1);
+    g.hChkHost   = mk_chk(hwnd, IDC_CHK_HOST,   L"Hostname",         322, 420, 120, 22, g.tab1);
+    g.hChkRand   = mk_chk(hwnd, IDC_CHK_RAND,   L"Randomize Serials",496, 420, 175, 22, g.tab1);
 
     // Device live preview box
     g.hDevPreview = CreateWindowExW(WS_EX_CLIENTEDGE, L"EDIT", L"",
                                     WS_CHILD | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL,
-                                    S(26), S(440), S(926), S(150), hwnd, (HMENU)IDC_DEV_PREVIEW, nullptr, nullptr);
+                                    S(26), S(448), S(926), S(142), hwnd, (HMENU)IDC_DEV_PREVIEW, nullptr, nullptr);
     set_font(g.hDevPreview, g.monoFont);
     g.tab1.push_back(g.hDevPreview);
 
     mk_btn(hwnd, IDC_DEV_SET_GLOBAL, L"Use device for whole PC", 26, 600, 200, 32, g.tab1);
     mk_btn(hwnd, IDC_DEV_OFF_GLOBAL, L"Turn global device off", 236, 600, 180, 32, g.tab1);
-    mk_btn(hwnd, IDC_DEV_RANDOMIZE,  L"Randomize Serials & UUID", 426, 600, 200, 32, g.tab1);
-    mk_btn(hwnd, IDC_DEV_TRY_BOTH,   L"Try OS + Device on one program...", 636, 600, 250, 32, g.tab1);
+    mk_btn(hwnd, IDC_DEV_RANDOMIZE,  L"Randomize Serials && UUID", 426, 600, 205, 32, g.tab1);
+    mk_btn(hwnd, IDC_DEV_TRY_BOTH,   L"Try OS + Device on one program...", 641, 600, 250, 32, g.tab1);
 
     // ---- TAB 2: Per-App Rules & IFEO ----
     mk_lbl(hwnd, L"Per-app rules override the global defaults. Select an OS profile (Tab 1) and/or Device profile (Tab 2), then add a program below.",
@@ -686,8 +687,8 @@ void create_ui(HWND hwnd) {
     mk_btn(hwnd, IDC_SYS_APPINIT_ON,  L"Machine-wide Injection: ON",     470, 138, 225, 32, g.tab3);
     mk_btn(hwnd, IDC_SYS_APPINIT_OFF, L"Machine-wide Injection: OFF",    705, 138, 225, 32, g.tab3);
 
-    mk_btn(hwnd, IDC_SYS_SVC_INSTALL, L"Install & Start SpoofSvc",       26, 180, 225, 32, g.tab3);
-    mk_btn(hwnd, IDC_SYS_SVC_REMOVE,  L"Stop & Uninstall SpoofSvc",      260, 180, 200, 32, g.tab3);
+    mk_btn(hwnd, IDC_SYS_SVC_INSTALL, L"Install && Start SpoofSvc",      26, 180, 225, 32, g.tab3);
+    mk_btn(hwnd, IDC_SYS_SVC_REMOVE,  L"Stop && Uninstall SpoofSvc",     260, 180, 200, 32, g.tab3);
     g.hKillBtn = mk_btn(hwnd, IDC_SYS_KILL_TOGGLE, L"Toggle Kill Switch",470, 180, 260, 32, g.tab3);
 
     mk_btn(hwnd, IDC_SYS_EDIT_OS,     L"Edit profiles.json",             26, 222, 160, 30, g.tab3);
