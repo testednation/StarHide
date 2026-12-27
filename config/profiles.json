@@ -1,0 +1,1301 @@
+{
+  "abi": 1,
+  "note": "Version/edition catalog. 'global' = profile id applied to every process that has no per-app rule. Values are what the spoof reports, NOT what this machine is.",
+  "global": null,
+
+  "apps": [
+    { "match": "*\\legacyapp.exe", "profile": "win7-sp1-pro", "enabled": true, "comment": "example: per-app rule, wins over 'global'" }
+  ],
+
+  "profiles": {
+    "win95-osr2": {
+      "label": "Windows 95 OSR2",
+      "comment": "platformId 1 = VER_PLATFORM_WIN32_WINDOWS. GetVersion puts the build in the high word; GetProductInfo does not exist on 9x.",
+      "major": 4, "minor": 0, "build": 1111, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 1, "productType": 1, "productInfo": 0, "suiteMask": 0,
+      "productName": "Microsoft Windows 95", "editionId": "",
+      "displayVersion": "", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "win98": {
+      "label": "Windows 98",
+      "comment": "platformId 1. 4.10.1998 is the retail build.",
+      "major": 4, "minor": 10, "build": 1998, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 1, "productType": 1, "productInfo": 0, "suiteMask": 0,
+      "productName": "Microsoft Windows 98", "editionId": "",
+      "displayVersion": "", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "win98se": {
+      "label": "Windows 98 Second Edition",
+      "comment": "98 SE really reports szCSDVersion ' A ' (winver: 4.10.2222 A); kept verbatim, spaces included.",
+      "major": 4, "minor": 10, "build": 2222, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": " A ",
+      "platformId": 1, "productType": 1, "productInfo": 0, "suiteMask": 0,
+      "productName": "Microsoft Windows 98 Second Edition", "editionId": "",
+      "displayVersion": "", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "winme": {
+      "label": "Windows Millennium Edition",
+      "comment": "platformId 1, version 4.90.",
+      "major": 4, "minor": 90, "build": 3000, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 1, "productType": 1, "productInfo": 0, "suiteMask": 0,
+      "productName": "Microsoft Windows Millennium Edition", "editionId": "",
+      "displayVersion": "", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "nt4-wks-sp6a": {
+      "label": "Windows NT Workstation 4.0 SP6a",
+      "comment": "First NT line. Note 4.0 is build 1381 here while 9x 4.00 is build 950-1111; platformId tells them apart.",
+      "major": 4, "minor": 0, "build": 1381, "ubr": 0,
+      "spMajor": 6, "spMinor": 0, "csdVersion": "Service Pack 6a",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 0,
+      "productName": "Microsoft Windows NT Workstation 4.0", "editionId": "Workstation",
+      "displayVersion": "SP6a", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "win2000-pro-sp4": {
+      "label": "Windows 2000 Professional SP4",
+      "major": 5, "minor": 0, "build": 2195, "ubr": 0,
+      "spMajor": 4, "spMinor": 0, "csdVersion": "Service Pack 4",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Microsoft Windows 2000 Professional", "editionId": "Professional",
+      "displayVersion": "SP4", "installationType": "Client",
+      "buildLabEx": ""
+    },
+
+    "winxp-sp3": {
+      "label": "Windows XP Professional SP3",
+      "major": 5, "minor": 1, "build": 2600, "ubr": 5512,
+      "spMajor": 3, "spMinor": 0, "csdVersion": "Service Pack 3",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Microsoft Windows XP Professional", "editionId": "Professional",
+      "displayVersion": "SP3", "installationType": "Client",
+      "buildLabEx": "2600.xpsp_sp3_qfe.130704-0421"
+    },
+
+    "xp-home-sp3": {
+      "label": "Windows XP Home Edition SP3",
+      "comment": "Home is distinguished from Pro by productInfo and VER_SUITE_PERSONAL.",
+      "major": 5, "minor": 1, "build": 2600, "ubr": 5512,
+      "spMajor": 3, "spMinor": 0, "csdVersion": "Service Pack 3",
+      "platformId": 2, "productType": 1, "productInfo": 2, "suiteMask": 512,
+      "productName": "Microsoft Windows XP Home Edition", "editionId": "Home",
+      "displayVersion": "SP3", "installationType": "Client",
+      "buildLabEx": "2600.xpsp_sp3_qfe.130704-0421"
+    },
+
+    "vista-sp2-biz": {
+      "label": "Windows Vista Business SP2",
+      "major": 6, "minor": 0, "build": 6002, "ubr": 18005,
+      "spMajor": 2, "spMinor": 0, "csdVersion": "Service Pack 2",
+      "platformId": 2, "productType": 1, "productInfo": 6, "suiteMask": 256,
+      "productName": "Windows Vista (TM) Business", "editionId": "Business",
+      "displayVersion": "SP2", "installationType": "Client",
+      "buildLabEx": "6002.18005.amd64fre.vistasp2_gdr.100218-0019"
+    },
+
+    "win7-sp1-pro": {
+      "label": "Windows 7 Professional SP1",
+      "major": 6, "minor": 1, "build": 7601, "ubr": 17514,
+      "spMajor": 1, "spMinor": 0, "csdVersion": "Service Pack 1",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 7 Professional", "editionId": "Professional",
+      "displayVersion": "SP1", "installationType": "Client",
+      "buildLabEx": "7601.17514.amd64fre.win7sp1_rtm.101119-1850"
+    },
+
+    "win7-sp1-ent": {
+      "label": "Windows 7 Enterprise SP1",
+      "major": 6, "minor": 1, "build": 7601, "ubr": 17514,
+      "spMajor": 1, "spMinor": 0, "csdVersion": "Service Pack 1",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 7 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "SP1", "installationType": "Client",
+      "buildLabEx": "7601.17514.amd64fre.win7sp1_rtm.101119-1850"
+    },
+
+    "win8.1-pro": {
+      "label": "Windows 8.1 Professional",
+      "major": 6, "minor": 3, "build": 9600, "ubr": 17415,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 8.1 Pro", "editionId": "Professional",
+      "displayVersion": "", "installationType": "Client",
+      "buildLabEx": "9600.17415.amd64fre.winblue_r4.141028-1500"
+    },
+
+    "win10-1809-pro": {
+      "label": "Windows 10 1809 Professional",
+      "major": 10, "minor": 0, "build": 17763, "ubr": 107,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "1809", "installationType": "Client",
+      "buildLabEx": "17763.1.amd64fre.rs5_release.180914-1434"
+    },
+
+    "win10-1909-pro": {
+      "label": "Windows 10 1909 Professional",
+      "major": 10, "minor": 0, "build": 18363, "ubr": 2274,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "1909", "installationType": "Client",
+      "buildLabEx": "18362.1.amd64fre.19h1_release.190318-1202"
+    },
+
+    "win10-21h2-pro": {
+      "label": "Windows 10 21H2 Professional",
+      "major": 10, "minor": 0, "build": 19044, "ubr": 1288,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "19041.1.amd64fre.vb_release.191206-1406"
+    },
+
+    "win10-22h2-home": {
+      "label": "Windows 10 22H2 Home",
+      "major": 10, "minor": 0, "build": 19045, "ubr": 3803,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "19041.1.amd64fre.vb_release.191206-1406"
+    },
+
+    "win10-22h2-pro": {
+      "label": "Windows 10 22H2 Professional",
+      "major": 10, "minor": 0, "build": 19045, "ubr": 3803,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "19041.1.amd64fre.vb_release.191206-1406"
+    },
+
+    "win10-ltsc2021": {
+      "label": "Windows 10 Enterprise LTSC 2021",
+      "comment": "LTSC reports PRODUCT_ENTERPRISE_S (125), not plain Enterprise (4), while ProductName still carries the LTSC string.",
+      "major": 10, "minor": 0, "build": 19044, "ubr": 1288,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 125, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise LTSC 2021", "editionId": "EnterpriseS",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "19041.1.amd64fre.vb_release.191206-1406"
+    },
+
+    "win11-21h2-home": {
+      "label": "Windows 11 21H2 Home",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-home-n": {
+      "label": "Windows 11 21H2 Home N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-home-sl": {
+      "label": "Windows 11 21H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-home-china": {
+      "label": "Windows 11 21H2 Home China",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro": {
+      "label": "Windows 11 21H2 Professional",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro-n": {
+      "label": "Windows 11 21H2 Professional N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro-wks": {
+      "label": "Windows 11 21H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro-wks-n": {
+      "label": "Windows 11 21H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-ent": {
+      "label": "Windows 11 21H2 Enterprise",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-ent-n": {
+      "label": "Windows 11 21H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-edu": {
+      "label": "Windows 11 21H2 Education",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-edu-n": {
+      "label": "Windows 11 21H2 Education N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro-edu": {
+      "label": "Windows 11 21H2 Pro Education",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-pro-edu-n": {
+      "label": "Windows 11 21H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-se": {
+      "label": "Windows 11 21H2 SE",
+      "comment": "Cloud-first education SKU: GetProductInfo 183 (PRODUCT_CLOUDE), EditionID CloudEdition, registry ProductName 'Windows 10 SE'.",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 183, "suiteMask": 256,
+      "productName": "Windows 10 SE", "editionId": "CloudEdition",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-21h2-se-n": {
+      "label": "Windows 11 21H2 SE N",
+      "comment": "N variant of the SE SKU: GetProductInfo 186 (PRODUCT_CLOUDEN), EditionID CloudEditionN, ProductName 'Windows 10 SE N'.",
+      "major": 10, "minor": 0, "build": 22000, "ubr": 795,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 186, "suiteMask": 256,
+      "productName": "Windows 10 SE N", "editionId": "CloudEditionN",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "22000.1.amd64fre.co_release.210604-1628"
+    },
+
+    "win11-22h2-home": {
+      "label": "Windows 11 22H2 Home",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-home-n": {
+      "label": "Windows 11 22H2 Home N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-home-sl": {
+      "label": "Windows 11 22H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-home-china": {
+      "label": "Windows 11 22H2 Home China",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro": {
+      "label": "Windows 11 22H2 Professional",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro-n": {
+      "label": "Windows 11 22H2 Professional N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro-wks": {
+      "label": "Windows 11 22H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro-wks-n": {
+      "label": "Windows 11 22H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-ent": {
+      "label": "Windows 11 22H2 Enterprise",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-ent-n": {
+      "label": "Windows 11 22H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-edu": {
+      "label": "Windows 11 22H2 Education",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-edu-n": {
+      "label": "Windows 11 22H2 Education N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro-edu": {
+      "label": "Windows 11 22H2 Pro Education",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-pro-edu-n": {
+      "label": "Windows 11 22H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-se": {
+      "label": "Windows 11 22H2 SE",
+      "comment": "Cloud-first education SKU: GetProductInfo 183 (PRODUCT_CLOUDE), EditionID CloudEdition, registry ProductName 'Windows 10 SE'.",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 183, "suiteMask": 256,
+      "productName": "Windows 10 SE", "editionId": "CloudEdition",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-22h2-se-n": {
+      "label": "Windows 11 22H2 SE N",
+      "comment": "N variant of the SE SKU: GetProductInfo 186 (PRODUCT_CLOUDEN), EditionID CloudEditionN, ProductName 'Windows 10 SE N'.",
+      "major": 10, "minor": 0, "build": 22621, "ubr": 2861,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 186, "suiteMask": 256,
+      "productName": "Windows 10 SE N", "editionId": "CloudEditionN",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-home": {
+      "label": "Windows 11 23H2 Home",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-home-n": {
+      "label": "Windows 11 23H2 Home N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-home-sl": {
+      "label": "Windows 11 23H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-home-china": {
+      "label": "Windows 11 23H2 Home China",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro": {
+      "label": "Windows 11 23H2 Professional",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro-n": {
+      "label": "Windows 11 23H2 Professional N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro-wks": {
+      "label": "Windows 11 23H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro-wks-n": {
+      "label": "Windows 11 23H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-ent": {
+      "label": "Windows 11 23H2 Enterprise",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-ent-n": {
+      "label": "Windows 11 23H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-edu": {
+      "label": "Windows 11 23H2 Education",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-edu-n": {
+      "label": "Windows 11 23H2 Education N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro-edu": {
+      "label": "Windows 11 23H2 Pro Education",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-pro-edu-n": {
+      "label": "Windows 11 23H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-se": {
+      "label": "Windows 11 23H2 SE",
+      "comment": "Cloud-first education SKU: GetProductInfo 183 (PRODUCT_CLOUDE), EditionID CloudEdition, registry ProductName 'Windows 10 SE'.",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 183, "suiteMask": 256,
+      "productName": "Windows 10 SE", "editionId": "CloudEdition",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-23h2-se-n": {
+      "label": "Windows 11 23H2 SE N",
+      "comment": "N variant of the SE SKU: GetProductInfo 186 (PRODUCT_CLOUDEN), EditionID CloudEditionN, ProductName 'Windows 10 SE N'.",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 186, "suiteMask": 256,
+      "productName": "Windows 10 SE N", "editionId": "CloudEditionN",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "win11-24h2-home": {
+      "label": "Windows 11 24H2 Home",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-home-n": {
+      "label": "Windows 11 24H2 Home N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-home-sl": {
+      "label": "Windows 11 24H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-home-china": {
+      "label": "Windows 11 24H2 Home China",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro": {
+      "label": "Windows 11 24H2 Professional",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro-n": {
+      "label": "Windows 11 24H2 Professional N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro-wks": {
+      "label": "Windows 11 24H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro-wks-n": {
+      "label": "Windows 11 24H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-ent": {
+      "label": "Windows 11 24H2 Enterprise",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-ent-n": {
+      "label": "Windows 11 24H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-edu": {
+      "label": "Windows 11 24H2 Education",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-edu-n": {
+      "label": "Windows 11 24H2 Education N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro-edu": {
+      "label": "Windows 11 24H2 Pro Education",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-pro-edu-n": {
+      "label": "Windows 11 24H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-se": {
+      "label": "Windows 11 24H2 SE",
+      "comment": "Cloud-first education SKU: GetProductInfo 183 (PRODUCT_CLOUDE), EditionID CloudEdition, registry ProductName 'Windows 10 SE'. Windows 11 SE stops at 24H2; there is no 25H2/26H2 SE.",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 183, "suiteMask": 256,
+      "productName": "Windows 10 SE", "editionId": "CloudEdition",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-se-n": {
+      "label": "Windows 11 24H2 SE N",
+      "comment": "N variant of the SE SKU: GetProductInfo 186 (PRODUCT_CLOUDEN), EditionID CloudEditionN, ProductName 'Windows 10 SE N'. Windows 11 SE stops at 24H2; there is no 25H2/26H2 SE.",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 186, "suiteMask": 256,
+      "productName": "Windows 10 SE N", "editionId": "CloudEditionN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-ent-ltsc": {
+      "label": "Windows 11 24H2 Enterprise LTSC 2024",
+      "comment": "LTSC 2024 still reports ProductName 'Windows 10 Enterprise LTSC 2024'.",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 125, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise LTSC 2024", "editionId": "EnterpriseS",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-ent-ltsc-n": {
+      "label": "Windows 11 24H2 Enterprise N LTSC 2024",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 126, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N LTSC 2024", "editionId": "EnterpriseSN",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-iot-ent": {
+      "label": "Windows 11 24H2 IoT Enterprise",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 188, "suiteMask": 256,
+      "productName": "Windows 10 IoT Enterprise", "editionId": "IoTEnterprise",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-24h2-iot-ent-ltsc": {
+      "label": "Windows 11 24H2 IoT Enterprise LTSC 2024",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 191, "suiteMask": 256,
+      "productName": "Windows 10 IoT Enterprise LTSC 2024", "editionId": "IoTEnterpriseS",
+      "displayVersion": "24H2", "installationType": "Client",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "win11-25h2-home": {
+      "label": "Windows 11 25H2 Home",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-home-n": {
+      "label": "Windows 11 25H2 Home N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-home-sl": {
+      "label": "Windows 11 25H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-home-china": {
+      "label": "Windows 11 25H2 Home China",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro": {
+      "label": "Windows 11 25H2 Professional",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro-n": {
+      "label": "Windows 11 25H2 Professional N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro-wks": {
+      "label": "Windows 11 25H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro-wks-n": {
+      "label": "Windows 11 25H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-ent": {
+      "label": "Windows 11 25H2 Enterprise",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-ent-n": {
+      "label": "Windows 11 25H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-edu": {
+      "label": "Windows 11 25H2 Education",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-edu-n": {
+      "label": "Windows 11 25H2 Education N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro-edu": {
+      "label": "Windows 11 25H2 Pro Education",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-25h2-pro-edu-n": {
+      "label": "Windows 11 25H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 26200, "ubr": 1,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "25H2", "installationType": "Client",
+      "buildLabEx": "26200.1.amd64fre.ge_release.250401-1500"
+    },
+
+    "win11-26h2-home": {
+      "label": "Windows 11 26H2 Home",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 101, "suiteMask": 256,
+      "productName": "Windows 10 Home", "editionId": "Core",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-home-n": {
+      "label": "Windows 11 26H2 Home N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 98, "suiteMask": 256,
+      "productName": "Windows 10 Home N", "editionId": "CoreN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-home-sl": {
+      "label": "Windows 11 26H2 Home Single Language",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 100, "suiteMask": 256,
+      "productName": "Windows 10 Home Single Language", "editionId": "CoreSingleLanguage",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-home-china": {
+      "label": "Windows 11 26H2 Home China",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 99, "suiteMask": 256,
+      "productName": "Windows 10 Home China", "editionId": "CoreCountrySpecific",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro": {
+      "label": "Windows 11 26H2 Professional",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro-n": {
+      "label": "Windows 11 26H2 Professional N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 49, "suiteMask": 256,
+      "productName": "Windows 10 Pro N", "editionId": "ProfessionalN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro-wks": {
+      "label": "Windows 11 26H2 Pro for Workstations",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 161, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations", "editionId": "ProfessionalWorkstation",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro-wks-n": {
+      "label": "Windows 11 26H2 Pro for Workstations N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 162, "suiteMask": 256,
+      "productName": "Windows 10 Pro for Workstations N", "editionId": "ProfessionalWorkstationN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-ent": {
+      "label": "Windows 11 26H2 Enterprise",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 4, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise", "editionId": "Enterprise",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-ent-n": {
+      "label": "Windows 11 26H2 Enterprise N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 5, "suiteMask": 256,
+      "productName": "Windows 10 Enterprise N", "editionId": "EnterpriseN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-edu": {
+      "label": "Windows 11 26H2 Education",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 121, "suiteMask": 256,
+      "productName": "Windows 10 Education", "editionId": "Education",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-edu-n": {
+      "label": "Windows 11 26H2 Education N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 122, "suiteMask": 256,
+      "productName": "Windows 10 Education N", "editionId": "EducationN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro-edu": {
+      "label": "Windows 11 26H2 Pro Education",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 164, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education", "editionId": "ProfessionalEducation",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "win11-26h2-pro-edu-n": {
+      "label": "Windows 11 26H2 Pro Education N",
+      "major": 10, "minor": 0, "build": 26300, "ubr": 9278,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 165, "suiteMask": 256,
+      "productName": "Windows 10 Pro Education N", "editionId": "ProfessionalEducationN",
+      "displayVersion": "26H2", "installationType": "Client",
+      "buildLabEx": "26300.1.amd64fre.ge_release.260401-1500"
+    },
+
+    "srv2012r2-std": {
+      "label": "Windows Server 2012 R2 Standard",
+      "major": 6, "minor": 3, "build": 9600, "ubr": 17415,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 7, "suiteMask": 400,
+      "productName": "Windows Server 2012 R2 Standard", "editionId": "ServerStandard",
+      "displayVersion": "", "installationType": "Server",
+      "buildLabEx": "9600.17415.amd64fre.winblue_r4.141028-1500"
+    },
+
+    "srv2012r2-dc": {
+      "label": "Windows Server 2012 R2 Datacenter",
+      "major": 6, "minor": 3, "build": 9600, "ubr": 17415,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 8, "suiteMask": 400,
+      "productName": "Windows Server 2012 R2 Datacenter", "editionId": "ServerDatacenter",
+      "displayVersion": "", "installationType": "Server",
+      "buildLabEx": "9600.17415.amd64fre.winblue_r4.141028-1500"
+    },
+
+    "srv2016-std": {
+      "label": "Windows Server 2016 Standard",
+      "comment": "ubr 0 = RTM baseline; servicing level not measured.",
+      "major": 10, "minor": 0, "build": 14393, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 7, "suiteMask": 400,
+      "productName": "Windows Server 2016 Standard", "editionId": "ServerStandard",
+      "displayVersion": "1607", "installationType": "Server",
+      "buildLabEx": "14393.0.amd64fre.rs1_release.160715-1616"
+    },
+
+    "srv2016-dc": {
+      "label": "Windows Server 2016 Datacenter",
+      "major": 10, "minor": 0, "build": 14393, "ubr": 0,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 8, "suiteMask": 400,
+      "productName": "Windows Server 2016 Datacenter", "editionId": "ServerDatacenter",
+      "displayVersion": "1607", "installationType": "Server",
+      "buildLabEx": "14393.0.amd64fre.rs1_release.160715-1616"
+    },
+
+    "srv2019-std": {
+      "label": "Windows Server 2019 Standard",
+      "major": 10, "minor": 0, "build": 17763, "ubr": 107,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 7, "suiteMask": 400,
+      "productName": "Windows Server 2019 Standard", "editionId": "ServerStandard",
+      "displayVersion": "1809", "installationType": "Server",
+      "buildLabEx": "17763.1.amd64fre.rs5_release.180914-1434"
+    },
+
+    "srv2019-dc": {
+      "label": "Windows Server 2019 Datacenter",
+      "major": 10, "minor": 0, "build": 17763, "ubr": 107,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 8, "suiteMask": 400,
+      "productName": "Windows Server 2019 Datacenter", "editionId": "ServerDatacenter",
+      "displayVersion": "1809", "installationType": "Server",
+      "buildLabEx": "17763.1.amd64fre.rs5_release.180914-1434"
+    },
+
+    "srv2022-std": {
+      "label": "Windows Server 2022 Standard",
+      "major": 10, "minor": 0, "build": 20348, "ubr": 2402,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 7, "suiteMask": 400,
+      "productName": "Windows Server 2022 Standard", "editionId": "ServerStandard",
+      "displayVersion": "21H2", "installationType": "Server",
+      "buildLabEx": "20348.1.amd64fre.fe_release.210507-1500"
+    },
+
+    "srv2022-dc": {
+      "label": "Windows Server 2022 Datacenter",
+      "major": 10, "minor": 0, "build": 20348, "ubr": 2402,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 8, "suiteMask": 400,
+      "productName": "Windows Server 2022 Datacenter", "editionId": "ServerDatacenter",
+      "displayVersion": "21H2", "installationType": "Server",
+      "buildLabEx": "20348.1.amd64fre.fe_release.210507-1500"
+    },
+
+    "srv2025-std": {
+      "label": "Windows Server 2025 Standard",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 7, "suiteMask": 400,
+      "productName": "Windows Server 2025 Standard", "editionId": "ServerStandard",
+      "displayVersion": "24H2", "installationType": "Server",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "srv2025-dc": {
+      "label": "Windows Server 2025 Datacenter",
+      "major": 10, "minor": 0, "build": 26100, "ubr": 1742,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 3, "productInfo": 8, "suiteMask": 400,
+      "productName": "Windows Server 2025 Datacenter", "editionId": "ServerDatacenter",
+      "displayVersion": "24H2", "installationType": "Server",
+      "buildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+
+    "srv-as-win10-22h2-pro": {
+      "label": "Server flavour -> full Windows 10 22H2 Professional",
+      "comment": "Lies about build too. Use when an installer/launcher rejects both 'Server' and the 2xxxx build range.",
+      "major": 10, "minor": 0, "build": 19045, "ubr": 3803,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "22H2", "installationType": "Client",
+      "buildLabEx": "19041.1.amd64fre.vb_release.191206-1406"
+    },
+
+    "srv-as-win11-23h2-pro": {
+      "label": "Server flavour -> full Windows 11 23H2 Professional",
+      "comment": "Same idea, newer target. Watch out: real Win11 still reports ProductName 'Windows 10 Pro'.",
+      "major": 10, "minor": 0, "build": 22631, "ubr": 3447,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "23H2", "installationType": "Client",
+      "buildLabEx": "22621.1.amd64fre.ni_release.220506-1250"
+    },
+
+    "srv2022-as-win10-pro-keepbuild": {
+      "label": "Server 2022 build 20348, reported as Client/Professional",
+      "comment": "Keeps the real 20348 build so feature detection stays honest, only flips product type/edition. This is the usual 'server as workstation' fix.",
+      "major": 10, "minor": 0, "build": 20348, "ubr": 2402,
+      "spMajor": 0, "spMinor": 0, "csdVersion": "",
+      "platformId": 2, "productType": 1, "productInfo": 48, "suiteMask": 256,
+      "productName": "Windows 10 Pro", "editionId": "Professional",
+      "displayVersion": "21H2", "installationType": "Client",
+      "buildLabEx": "20348.1.amd64fre.fe_release.210507-1500"
+    }
+  }
+}
