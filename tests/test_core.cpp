@@ -1,5 +1,7 @@
 #include "../src/common/store.h"
 #include "../src/common/smbios_builder.h"
+#include "../src/common/permanent.h"
+#include <sys/stat.h>
 
 #include <cassert>
 #include <cstdio>
@@ -103,6 +105,29 @@ int main() {
     auto resGlobal = sh::resolve_for_process(st, L"C:\\Windows\\notepad.exe");
     assert(resGlobal.hasOs && resGlobal.os.id == "win10-22h2-pro");
     assert(resGlobal.hasDevice && resGlobal.device.id == "dell-xps-13-9340");
+
+    // Test permanent persistence & backup serialization
+    mkdir("/tmp/StarHideProgramData", 0755);
+    std::wstring pmsg;
+    assert(sh::perm_create_backup(true, pmsg));
+    assert(sh::perm_backup_exists());
+    sh::PermOptions popts;
+    popts.applyBiosReg = true;
+    popts.applyMacReg = true;
+    popts.installBootReapply = true;
+    popts.randomizeSerials = true;
+    popts.serialSeed = 0xCAFEBABE12345678ULL;
+    assert(sh::perm_apply_device(st, "asus-rog-zephyrus-g16", popts, pmsg));
+    sh::PermState loadedPerm;
+    assert(sh::load_perm_state(loadedPerm));
+    assert(loadedPerm.active && loadedPerm.deviceId == "asus-rog-zephyrus-g16");
+    assert(loadedPerm.options.applyMacReg && loadedPerm.options.installBootReapply);
+    assert(loadedPerm.effectiveMac.rfind("2C:FD:A1", 0) == 0);
+    auto diffRows = sh::perm_get_diff();
+    assert(diffRows.size() >= 30);
+    assert(sh::perm_restore_backup(pmsg));
+    assert(sh::load_perm_state(loadedPerm) && !loadedPerm.active);
+    std::printf("[TEST] Verified permanent state, backup, diff (%zu rows), and restore!\n", diffRows.size());
 
     std::printf("[TEST] ALL CORE TESTS PASSED!\n");
     return 0;

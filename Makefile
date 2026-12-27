@@ -5,10 +5,10 @@ CXX32 := i686-w64-mingw32-g++
 CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter -DUNICODE -D_UNICODE -D_WIN32_WINNT=0x0A00
 LDFLAGS  := -static -static-libgcc -static-libstdc++ -s
 
-COMMON_SRC := src/common/store.cpp src/common/smbios_builder.cpp src/common/system_integration.cpp
+COMMON_SRC := src/common/store.cpp src/common/smbios_builder.cpp src/common/system_integration.cpp src/common/permanent.cpp
 HOOK_SRC   := src/hook/minihook.cpp
 
-DIST := dist/StarHide-2.0.0
+DIST := dist/StarHide-2.1.0
 
 .PHONY: all clean test dist-zip
 
@@ -77,13 +77,13 @@ $(DIST)/probever32.exe: src/tools/probever.cpp src/common/store.cpp src/common/s
 
 test:
 	mkdir -p build
-	g++ -std=c++17 -O2 -Wall -Wextra tests/test_core.cpp src/common/store.cpp src/common/smbios_builder.cpp -o build/test_core
+	g++ -std=c++17 -O2 -Wall -Wextra tests/test_core.cpp src/common/store.cpp src/common/smbios_builder.cpp src/common/permanent.cpp -o build/test_core
 	./build/test_core
 
 dist-zip: all
 	mkdir -p dist
-	cd dist && zip -r -q StarHide-2.0.0-portable.zip StarHide-2.0.0
-	zip -r -q dist/StarHide-2.0.0-source.zip config installer scripts src tests Makefile README.md
+	cd dist && zip -r -q StarHide-2.1.0-portable.zip StarHide-2.1.0
+	zip -r -q dist/StarHide-2.1.0-source.zip config installer scripts src tests Makefile README.md build.bat
 
 clean:
 	rm -rf build dist

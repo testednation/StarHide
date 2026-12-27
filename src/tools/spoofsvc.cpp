@@ -9,6 +9,7 @@
 #include <string>
 #include <vector>
 
+#include "../common/permanent.h"
 #include "../common/store.h"
 #include "../common/system_integration.h"
 
@@ -144,6 +145,12 @@ SweepStats do_sweep(const sh::Store& store, bool onlyNew) {
 void run_watch_loop(bool foreground) {
     sh::Store store;
     sh::load_store(store);
+    {
+        std::wstring permMsg;
+        if (sh::perm_reapply_saved(store, permMsg) && !permMsg.empty()) {
+            svc_log("perm reapply: " + sh::wide_to_utf8(permMsg));
+        }
+    }
     svc_log("started: globalOs=" + (store.globalOs.empty() ? "off" : store.globalOs) +
             " globalDevice=" + (store.globalDevice.empty() ? "off" : store.globalDevice) +
             " rules=" + std::to_string(store.apps.size()));

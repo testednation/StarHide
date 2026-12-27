@@ -6,7 +6,7 @@ import struct
 import subprocess
 import sys
 
-DIST = "/home/antigravity/StarHide/dist/StarHide-2.0.0"
+DIST = "/home/antigravity/StarHide/dist/StarHide-2.1.0"
 EXPECTED_ARCH = {
     "StarHide.exe": 0x8664,
     "spoofrun.exe": 0x8664,
