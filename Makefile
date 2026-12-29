@@ -80,6 +80,9 @@ test:
 	g++ -std=c++17 -O2 -Wall -Wextra tests/test_core.cpp src/common/store.cpp src/common/smbios_builder.cpp src/common/permanent.cpp -o build/test_core
 	./build/test_core
 
+test-functional: all
+	bash scripts/functional_test.sh
+
 dist-zip: all
 	mkdir -p dist
 	cd dist && zip -r -q StarHide-2.1.0-portable.zip StarHide-2.1.0

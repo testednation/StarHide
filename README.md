@@ -47,3 +47,10 @@ spoofctl kill on
 ## Emergency Safety Net
 
 Create an empty file at `%ProgramData%\Spoof\DISABLE` (or click **Emergency Kill Switch** in the GUI / run `spoofctl kill on`) to immediately make all StarHide runtime hooks pass through untouched. To revert permanent Registry changes, click **Restore Original Backup** or run `spoofctl perm restore`.
+
+## Verification & Testing
+
+```bash
+make test             # Core C++ unit tests (127 OS + 130 devices SMBIOS/ACPI/permanent)
+make test-functional  # Full 65-check live Wine end-to-end functional test suite
+```

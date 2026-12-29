@@ -119,10 +119,26 @@ DecodedInsn decode_insn(const uint8_t* code, bool is64) {
             d.valid = true;
             return d;
         }
-        if (op2 == 0x1F || op2 == 0x10 || op2 == 0x11 || op2 == 0x28 || op2 == 0x29 ||
+        if (op2 == 0x1E || op2 == 0x1F || op2 == 0x10 || op2 == 0x11 || op2 == 0x28 || op2 == 0x29 ||
+            op2 == 0x2E || op2 == 0x2F || op2 == 0x57 ||
             (op2 >= 0x40 && op2 <= 0x4F) || op2 == 0xAF || op2 == 0xB6 || op2 == 0xB7 ||
             op2 == 0xBE || op2 == 0xBF || op2 == 0xB1 || op2 == 0xC1 || op2 == 0xA3 || op2 == 0xAB) {
             decode_modrm(d.isRipRel, d.dispOffset);
+            d.len = (uint8_t)(p - code);
+            d.valid = true;
+            return d;
+        }
+        if (op2 == 0x38) {
+            p++; // 3-byte opcode 0F 38 xx
+            decode_modrm(d.isRipRel, d.dispOffset);
+            d.len = (uint8_t)(p - code);
+            d.valid = true;
+            return d;
+        }
+        if (op2 == 0x3A) {
+            p++; // 3-byte opcode 0F 3A xx + imm8
+            decode_modrm(d.isRipRel, d.dispOffset);
+            p += 1;
             d.len = (uint8_t)(p - code);
             d.valid = true;
             return d;
